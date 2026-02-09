@@ -5,8 +5,12 @@ icon: fas fa-user
 order: 5
 ---
 ## Work Experience
+
+**AI Engineer**, - London, UK
+October 2025 - present
+
 **ML/NLP Engineer**, - Glasgow, UK
-May 2024 - Present
+May 2024 - October 2025
 
 
 **Data Scientist**  
